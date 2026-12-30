@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#070911">
+<title>Free game VFX · RegenDevLab</title>
+<meta name="description" content="Free visual effects for game developers. Preview spells and attacks, choose a format and get the files from RegenDevLab.">
+<meta property="og:title" content="RegenDevLab · Free game VFX">
+<meta property="og:description" content="A library of free visual effects for your game.">
+<meta property="og:image" content="https://i9enzu.github.io/regendevlab-vfx/lab.png">
+<link rel="icon" href="mark.png">
+<link rel="preload" href="sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script defer src="catalog.js"></script>
+<script defer src="library.js"></script>
+</head>
+<body>
+<svg class="defs" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+<symbol id="external" viewBox="0 0 24 24"><path d="M6 18 18 6M6 6h12v12"/></symbol>
+<symbol id="down" viewBox="0 0 24 24"><path d="M12 3v13m-5-5 5 5 5-5M4 15v5h16v-5"/></symbol>
+<symbol id="close" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></symbol>
+<symbol id="ig" viewBox="0 0 24 24"><rect x="2.8" y="2.8" width="18.4" height="18.4" rx="5.4"/><circle cx="12" cy="12" r="4.4"/><circle cx="17.5" cy="6.7" r=".75" fill="currentColor" stroke="none"/></symbol>
+<symbol id="git" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 .5A11.7 11.7 0 0 0 8.3 23.3c.6.1.8-.25.8-.56l-.01-2.18c-3.26.71-3.95-1.39-3.95-1.39-.53-1.35-1.3-1.71-1.3-1.71-1.07-.72.08-.71.08-.71 1.18.08 1.8 1.2 1.8 1.2 1.04 1.8 2.73 1.27 3.4.97.11-.75.41-1.27.74-1.56-2.61-.29-5.35-1.3-5.35-5.78a4.5 4.5 0 0 1 1.2-3.14c-.12-.3-.52-1.49.11-3.11 0 0 .99-.32 3.23 1.2a11.3 11.3 0 0 1 5.88 0c2.24-1.52 3.23-1.2 3.23-1.2.63 1.62.23 2.81.11 3.11a4.5 4.5 0 0 1 1.2 3.14c0 4.49-2.75 5.48-5.36 5.77.42.37.8 1.08.8 2.19l-.01 3.2c0 .31.21.67.81.56A11.7 11.7 0 0 0 12 .5Z"/></symbol>
+</svg>
+<header><div class="wrap">
+<a class="brand" href="./"><img src="mark.png" alt="" width="35" height="35">Regen<span>Dev</span>Lab</a>
+<nav aria-label="Main"><a class="active" href="#library">VFX library</a><a href="#guide">How it works</a><button class="license">License</button></nav>
+<div class="social"><a href="https://www.instagram.com/regendevlab/" aria-label="Instagram"><svg><use href="#ig"/></svg></a><a class="github" href="https://github.com/i9enzu/regendevlab-vfx" aria-label="GitHub"><svg><use href="#git"/></svg><span>GitHub</span><svg><use href="#external"/></svg></a></div>
+</div></header>
+<main>
+<section class="hero" id="top">
+<div class="wrap"><div class="copy">
+<div class="eyebrow"><i></i>Game asset library</div>
+<h1>Free <em>VFX</em> for<br>your game<span>.</span></h1>
+<p id="intro">Our first pack is brewing. Follow the lab to see how we make each effect and hear when it’s ready to download.</p>
+<div class="actions"><a class="primary" id="action" href="https://www.instagram.com/regendevlab/"><svg><use href="#ig"/></svg>Follow on Instagram<svg><use href="#external"/></svg></a><a class="guideLink" href="#guide">How it works <svg><path d="M12 4v15m-6-6 6 6 6-6"/></svg></a></div>
+</div></div>
+</section>
+<div class="wrap">
+<section id="library" hidden>
+<div class="sectionHead"><h2>VFX library <small id="count"></small></h2>
+<div class="filters"><label><svg><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg><input type="search" placeholder="Search effects" aria-label="Search effects"></label>
+<select id="format" aria-label="Format"><option value="">All formats</option></select>
+<select id="collection" aria-label="Collection"><option value="">All collections</option></select></div></div>
+<div id="cards"></div><div id="noMatches" hidden>No effects match your search. <button>Clear filters</button></div>
+<button id="more" hidden>Show more effects ↓</button>
+</section>
+<section id="guide">
+<div class="sectionHead"><h2>How it works</h2><button class="license">Usage license <svg><use href="#external"/></svg></button></div>
+<div class="steps">
+<article><div class="pixel"><svg viewBox="0 0 24 24"><path fill="#d3ff73" d="M1 4h22v2H1zM1 6h2v12H1zM21 6h2v12h-2z"/><path fill="#96d236" d="M1 18h22v2H1zM9 8h2v1h2v2h2v2h-2v2h-2v1H9z"/><path fill="#e8ffc3" d="M9 8h2v7H9zm2 2h2v4h-2zm2 1h2v2h-2z"/></svg></div><span>01</span><h3>Preview an effect</h3><p>Browse by collection and open an effect to see it up close.</p></article>
+<article><div class="pixel"><svg viewBox="0 0 24 24"><path fill="#ae92ff" d="M2 6h2V4h7v2h10v2h2v11h-2v2H2z"/><path fill="#7554bc" d="M4 8h16v10H4z"/><path fill="#d6c7ff" d="M4 6h6v2H4zm1 5h18v6h-2v2H3v-4h2z"/><path fill="#9780ef" d="M5 13h18v4h-2v2H3v-2h2z"/></svg></div><span>02</span><h3>Choose your format</h3><p>Check what’s included, then download the matching ZIP directly from GitHub.</p></article>
+<article><div class="pixel"><svg viewBox="0 0 24 24"><path fill="#74e7ff" d="M4 5h6v2h4V5h6v2h2v5h2v7h-2v2h-4v-2h-2v-2H8v2H6v2H2v-2H0v-7h2V7h2z"/><path fill="#2b8abf" d="M0 16h2v2h4v-2h2v-2h8v2h2v2h4v-2h2v3h-2v2h-4v-2h-2v-2H8v2H6v2H2v-2H0z"/><path fill="#11273f" d="M6 8h2v2h2v2H8v2H6v-2H4v-2h2zm9 3h2v2h-2zm3-3h2v2h-2z"/></svg></div><span>03</span><h3>Bring it into your game</h3><p>Unzip the files and follow the included guide to set up the effect in your project.</p></article>
+</div></section>
+</div></main>
+<footer class="wrap"><span><img src="mark.png" width="22" height="22" alt=""> RegenDevLab</span><a href="https://www.instagram.com/regendevlab/">@regendevlab <svg><use href="#external"/></svg></a><button class="license">License</button></footer>
+<dialog id="detail" aria-labelledby="itemName"><button class="close" aria-label="Close"><svg><use href="#close"/></svg></button>
+<div id="media"></div><div class="inside"><div id="itemSet" class="eyebrow"></div><h2 id="itemName"></h2><p id="desc"></p><div id="files"></div>
+<div class="detailFoot"><button class="license">Usage license</button><button id="share">Copy link</button></div></div></dialog>
+<dialog id="terms" aria-labelledby="termsTitle"><button class="close" aria-label="Close"><svg><use href="#close"/></svg></button><div class="inside">
+<div class="eyebrow">RegenDevLab</div><h2 id="termsTitle">Usage license</h2><p></p></div></dialog>
+</body></html>
